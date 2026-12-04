@@ -4,6 +4,8 @@ Gra 2D w stylu soulslike/metroidvania inspirowana samouczkami z popularnych gier
 
 **https://nonahex-4.github.io/soulslike-simulator-prototype/** – otwiera się od razu w przeglądarce, nic nie instalujesz. *(wczesny prototyp testowy – gra powstanie ponownie od zera, w nowym wydaniu)*
 
+<img width="622" height="306" alt="image" src="https://github.com/user-attachments/assets/d2bd41af-e1f4-438e-9552-ab04a2f41146" />
+
 ## O co chodzi
 
 Zaczynasz w samouczku, który uczy Cię podstaw ("Idź w lewo. Tak, w lewo."). Po przejściu przez bramę przebijasz się przez szkielety i trafiasz na arenę z bossem – **Wielkim Szkieletem (1000 HP)**.
